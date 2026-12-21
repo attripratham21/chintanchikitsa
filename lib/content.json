@@ -948,30 +948,21 @@
   }
  },
  "notfor": {
-  "title": "Before You Inquire: Who This Space Is Not For",
-  "intro": "Deep work requires mutual readiness. Because we hold a limited number of containers each season, we protect the stillness and integrity of this space carefully.",
-  "lead": "This work is likely not the right fit if you are currently looking for:",
+  "title": "A space for exploration, not instant answers.",
+  "intro": "Chintan.Chikitsa may not be the right fit for everyone, and that is perfectly alright.",
+  "lead": "This work may not be suited to those who are looking for:",
   "items": [
-   [
-    "Instant symptom relief without root inquiry",
-    "If you want a quick technique to silence anxiety, force a business breakthrough, or smooth over a relationship conflict without looking at the deeper systemic or childhood pattern holding it in place, this space will feel too slow."
-   ],
-   [
-    "Someone to carry responsibility for your life",
-    "We do not offer predictions, rescue plans, or step-by-step instructions on how to live. Our role is to hold a clear mirror so you can see the hidden dynamics clearly and reclaim your own ground."
-   ],
-   [
-    "Spiritual bypassing or performative positivity",
-    "We do not cover difficult realities with comforting platitudes. Honest alignment requires the willingness to look calmly at grief, unspoken family loyalties, and uncomfortable truths without judgment."
-   ],
-   [
-    "Acute medical or psychiatric crisis support",
-    "Our work explores somatic memory, breath, and systemic patterns alongside conventional care—it is not a substitute for emergency medical intervention, clinical diagnosis, or psychiatric treatment."
-   ]
+    "Instant solutions, guaranteed outcomes or a quick fix to complex personal experiences.",
+    "Medical or psychiatric diagnosis, treatment, or emergency mental health support.",
+    "Someone to make decisions on their behalf or tell them how they should live.",
+    "A purely predictive approach that focuses on telling the future rather than exploring present patterns and possibilities.",
+    "A process that requires no personal reflection, participation or willingness to look beyond familiar responses."
   ],
-  "homeTitle": "Who Finds a Home Here",
-  "home": "This sanctuary is built for those who have already tried fixing things on the surface—through strategy, willpower, or endless analysis—and have realized the root lies deeper. If you are ready to slow down, listen to what your body and lineage are quietly communicating, and put down the weight that was never yours to carry, we welcome your inquiry."
- },
+  "after": [
+    "Our approach is rooted in curiosity, self-awareness and the willingness to explore what may be influencing the way you think, feel, relate and respond.",
+    "If you are seeking a space to understand yourself more deeply, rather than simply seeking an immediate answer, you may find this work meaningful."
+  ]
+},
  "about": {
   "creds": [
    "regression therapist",
