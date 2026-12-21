@@ -33,8 +33,8 @@ function Form() {
       </form>
       <p className="small it" style={{ marginTop: 20 }}>{c.disclaimer}</p>
       <h2 style={{ marginTop: 70 }}>{nf.title}</h2><p>{nf.intro}</p><p><b>{nf.lead}</b></p>
-      {nf.items.map(([a, b]) => <p key={a}><b>{a}:</b> {b}</p>)}
-      <h3 style={{ marginTop: 40 }}>{nf.homeTitle}</h3><p>{nf.home}</p>
+      <ul className="ticks" style={{ maxWidth: "none" }}>{nf.items.map((x) => <li key={x}>{x}</li>)}</ul>
+      {nf.after.map((x, i) => <p key={i} className={i === 1 ? "it" : ""}>{x}</p>)}
     </div></section></>;
 }
 export default function Inquire() { return <Suspense fallback={null}><Form /></Suspense>; }
