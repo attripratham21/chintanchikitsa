@@ -42,7 +42,7 @@ export default function About() {
 
     <section className="sec"><div className="wrap">
       <div className="intro"><p className="kick">My Journey</p><h2>From understanding the world around me to exploring the world within.</h2><div className="rule" /></div>
-      <ol className="tl">{JOURNEY.map((t, i) => <li key={i}><span className="dot">{String(i + 1).padStart(2, "0")}</span><p>{t}</p></li>)}</ol>
+      <div className="n">{JOURNEY.map((t, i) => <p key={i}>{t}</p>)}</div>
       <p className="center it" style={{ fontSize: "1.5rem", fontFamily: "'Cormorant Garamond',serif", marginTop: 40 }}>This understanding became the foundation of Chintan.Chikitsa.</p>
     </div></section>
 
